@@ -2,7 +2,6 @@
 #include <stdio.h>
 #include <math.h>
 
-// Функция проверки: является ли строка натуральным числом
 int proverka_na_naturalnoe(const char *stroka) {
     if (stroka[0] == '\0' || stroka[0] == '0' || stroka[0] == '-') return 0;
     for (int i = 0; stroka[i] != '\0'; i++) {
